@@ -1,0 +1,11 @@
+torch
+torchvision
+numpy
+pandas
+scipy
+opencv-python-headless
+matplotlib
+pillow
+tifffile
+imagecodecs
+openpyxl

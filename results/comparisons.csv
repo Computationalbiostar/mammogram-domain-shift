@@ -1,0 +1,15 @@
+comparison,dice_difference,dice_ci_low,dice_ci_high,false_alarm_difference,false_alarm_ci_low,false_alarm_ci_high
+All layers (10) against unchanged,+0.26,+0.18,+0.34,+0.09,-0.14,+0.34
+With normals (50) against unchanged,+0.29,+0.21,+0.37,-0.17,-0.36,+0.02
+All layers (10) against No outlines (10),+0.16,+0.08,+0.22,+0.01,-0.19,+0.22
+With normals (50) against All layers (50),-0.03,-0.05,+0.00,-0.30,-0.43,-0.19
+"Attention against U-Net, 10 images",+0.02,-0.02,+0.08,-0.02,-0.21,+0.19
+"Attention against U-Net, all images",+0.00,-0.02,+0.02,-0.03,-0.15,+0.08
+With normals (10) against unchanged,+0.23,+0.14,+0.31,-0.16,-0.35,+0.02
+With normals (all) against unchanged,+0.35,+0.25,+0.45,-0.15,-0.34,+0.04
+All layers (all) against unchanged,+0.35,+0.25,+0.44,+0.14,-0.08,+0.33
+All layers: all images against 10,+0.09,+0.03,+0.16,+0.05,-0.10,+0.22
+With normals: all images against 10,+0.13,+0.06,+0.20,+0.02,-0.11,+0.13
+With normals: all images against 50,+0.06,+0.03,+0.10,+0.03,-0.10,+0.16
+"With normals against DMID only, 10 images",+0.03,-0.07,+0.13,-0.12,-0.30,+0.08
+"With normals against DMID only, all images",-0.01,-0.07,+0.06,-0.01,-0.17,+0.15
