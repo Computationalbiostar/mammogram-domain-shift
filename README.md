@@ -137,3 +137,7 @@ The figures and notebook outputs show scans from both datasets, cropped, resized
 - Lee et al. (2017), CBIS-DDSM. [doi:10.1038/sdata.2017.177](https://doi.org/10.1038/sdata.2017.177)
 - Oza et al. (2023), DMID. [doi:10.6084/m9.figshare.24522883.v2](https://doi.org/10.6084/m9.figshare.24522883.v2)
 - Oktay et al. (2018), Attention U-Net. [arXiv:1804.03999](https://arxiv.org/abs/1804.03999)
+
+## License
+
+Copyright (c) 2026 Computationalbiostar. The code is released under the [MIT License](LICENSE). The mammograms shown in the figures and notebooks are not covered by it: they keep the licences of their original datasets, listed under [Data sources and image credits](#data-sources-and-image-credits).
